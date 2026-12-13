@@ -8,14 +8,18 @@
 
 ## 下载
 
-最新版本：`1.11.1`
+最新版本：`1.12.0`
+
+- [v1.12.0 Release](https://github.com/ks-lm-kf/harmony-kslmkf-karing-hap/releases/tag/v1.12.0)
+- [下载 karing-harmony-1.12.0.hap](https://github.com/ks-lm-kf/harmony-kslmkf-karing-hap/releases/download/v1.12.0/karing-harmony-1.12.0.hap)
+- 文件大小：`68,436,908` bytes
+- SHA256：`6FC283CE66E7511F13B9B7823BB607770CB1A6C6B172DF43AC76F8D8DF24F16D`
+
+历史版本：
 
 - [v1.11.1 Release](https://github.com/ks-lm-kf/harmony-kslmkf-karing-hap/releases/tag/v1.11.1)
 - [下载 karing-harmony-1.11.1.hap](https://github.com/ks-lm-kf/harmony-kslmkf-karing-hap/releases/download/v1.11.1/karing-harmony-1.11.1.hap)
-- 文件大小：`48,475,386` bytes
 - SHA256：`D3AEC231E96C5EEF243FC57CD5BDBEDDE696BC1D2D3B11F6534D630C29521A85`
-
-历史版本：
 
 - [v1.11.0 Release](https://github.com/ks-lm-kf/harmony-kslmkf-karing-hap/releases/tag/v1.11.0)
 - [下载 karing-harmony-1.11.0.hap](https://github.com/ks-lm-kf/harmony-kslmkf-karing-hap/releases/download/v1.11.0/karing-harmony-1.11.0.hap)
@@ -62,7 +66,7 @@
 - `compatibleSdkVersion`：HarmonyOS `6.1.0(23)`
 - 目标设备 API：API 23 及以上手机，已在 API 26 真机验证
 
-`1.11.1` 是面向手机的 arm64 HAP，不包含仅用于模拟器的 `x86_64` ABI。
+`1.12.0` 是面向手机的 arm64 HAP，不包含仅用于模拟器的 `x86_64` ABI。
 
 ## 特性
 
@@ -81,20 +85,32 @@
 - 每次启动可检查公开仓库 Release 是否有新版本；发现新版本时显示更新内容并可跳转 Release 页面。
 - 设置页 / 组件页显示应用、Native wrapper 和 Karing / sing-box 核心相关版本信息。
 - 首页显示本机公网与代理出口的 IPv4、IPv6、国家和地区，并提供常用境外站点实时延迟与半小时速度折线图。
-- 支持跟随系统、浅色、深色、主题色、自定义颜色和背景图片设置。
-- 支持液态玻璃与沉浸光效，状态栏和手势导航区域采用沉浸式布局。
+- 支持跟随系统、浅色、深色、主题色、自定义颜色、自定义背景图（含默认光场状态标识与实时玻璃预览），并可独立调节背景图不透明度、卡片不透明度与背景模糊度。
+- 采用 HarmonyOS 6.1 原生液态玻璃与全屏沉浸式布局（`HdsNavigation` + 悬浮胶囊 `HdsTabs` + `hdsMaterial` 系统材质）。
 - 设置页支持诊断日志开关、20 MiB 自动覆盖、崩溃恢复记录、容量统计、导出和清除。
 
 ## 更新日志
 
 完整记录见 [CHANGELOG.md](CHANGELOG.md)。
 
+### 1.12.0
+
+- 升级内嵌 `KaringX/sing-box` 核心至 `sing-box 1.14.4`（基于 `Go 1.25.11` 重新编译 ARM64 与 x86_64 双架构核心，启用 `with_acme`、`with_shadowsocksr`、`with_grpc`、`with_masque`、`with_sudoku`、`with_trusttunnel`、`with_karing`、`with_low_memory` 等特性标签），同步更新 `@ohos/hypium` 至 `1.0.30` 及“设置 -> 关于”组件版本清单。
+- 适配 sing-box 1.14 路由与 TUN 配置规范：清理 TUN 入站已废弃的 `sniff` / `domain_strategy` / `gso` 等旧字段，统一通过路由 `{ action: 'sniff' }` 规则进行协议嗅探；全局模式保留内网直连规则，并提前执行订阅伪节点过滤。
+- 全面重构为 HarmonyOS 6.1 原生液态玻璃界面：主框架切换为 `@kit.UIDesignKit` 原生 `HdsNavigation`（顶部渐进磨砂联动滚动）与悬浮胶囊 `HdsTabs`（支持 `hdsMaterial` 沉浸式系统材质动态探测与平滑降级）。
+- 优化全屏沉浸式状态栏与手势条避让：合并状态栏与挖孔安全区、同步浅色/深色系统栏图标对比度，消除状态栏与标题栏交界断层线；底图采用全屏无裁切高斯径向光场，浅色与深色模式均平滑扩散无硬边。
+- 首页视觉与交互升级：将启动大圆盘改为高质感液态玻璃渐变胶囊开关；节点条改为语境自适应双按钮（未连接 `切换节点` / 连接后 `测速` + `自动选优`）；收紧实时速度图高度并将连接数收拢到标题徽标，统一上传/下载图标风格并过滤底层冗余提示。
+- 重构检查更新弹窗与首次使用条款弹窗：检查更新弹窗加入应用图标与状态角标、版本对比胶囊、去 Markdown 噪点的更新日志，并在手动检查已是最新或失败时提供清晰弹窗反馈；首次使用条款改为居中悬浮液态玻璃卡片、三项隐私要点胶囊、01-10 编号条款列表与阅读进度条，并在“设置 -> 关于”新增“查看使用条款”入口。
+- 全面优化代理、配置与设置页交互：代理页整合单行三按钮工具条、全宽边缘渐变分组条与分组名中文化（如 `GLOBAL` 显示为 `全局节点`），支持整行点击切节点；配置页改为列表优先、新增与编辑收进居中弹窗；设置页二级标签固定顶部、所有页签顶部对齐，常规与规则开关统一为原生 `Toggle`，节点地址策略改为 1+2x2 对称布局，DNS 页内置模式自动隐藏外部端口配置，均衡页提供直观中文预设胶囊并隐藏复杂参数至可折叠区。
+- 外观页新增“液态玻璃 / 纯净简约”两段切换、5 色单行对称主题色与折叠式自定义色值；升级“自定义背景图”卡片，标注“默认光场 / 已自定义”状态并提供实时玻璃预览窗，支持独立调节“背景图不透明度”“卡片不透明度”与“背景模糊度”。
+- 保持 API 23 最低兼容、API 24 目标版本和 arm64-v8a 手机 HAP，已通过 `23/23` 本地单元测试并在 API 26 真机完成浅色/深色全场景验证。
+
 ### 1.11.1
 
 - 修复订阅含 `fp=unsafe`、`none`、`golang` 或大小写不一致 uTLS 指纹时核心初始化失败导致无法启动的问题（对应 issue #17）；Reality 节点自动回退 `chrome` 指纹，普通 TLS 节点自动清理无效 `utls` 配置。
 - 增强核心启动前配置校验，执行 `box.New` 级初始化检查，自动剔除损坏的单节点并保留其余有效代理节点。
 - 新增“自动过滤流量/公告节点”设置开关（默认开启，位于“设置 -> 概览”与“负载均衡”页），支持一键隐藏或保留信息类节点（对应 issue #18）。
-- 增强订阅伪节点识别，支持剥离前导 `[协议]`、`【公告】`、`(通知)` 及各类 Emoji 符号，覆盖 `[vless]剩余流量：...`、`📅 日期：...`、`官网地址`、`防失联`、`务必收藏` 等常见机场格式。
+- 增强订阅伪节点识别，支持剥离前导 `[协议]`、`【公告】`、`(通知)` 及各类 Emoji 符号，覆盖 `[vless]剩余流量：...`、`日期：...`、`官网地址`、`防失联`、`务必收藏` 等常见机场格式。
 - 还原订阅下载失败时的真实网络/HTTP 报错并提示可开启“订阅代理更新”；对已含 `target=` / `format=` 的转换链接保留原参数不再覆盖。
 - 代理页补充快速 Ping 与真连接测速说明，配置页补充支持的订阅格式说明。
 - ARM64 与 x86_64 核心均按 HarmonyOS API 23 最低版本重新编译；保持 API 23 最低兼容、API 24 目标版本和 arm64-v8a 手机 HAP，并在 API 26 真机完成验证。
@@ -202,7 +218,7 @@
 提交问题时建议包含：
 
 - 手机型号、HarmonyOS 版本和 API 版本。
-- HAP 版本，例如 `1.11.0`。
+- HAP 版本，例如 `1.12.0`。
 - 安装方式和是否为首次安装。
 - 订阅或配置类型，例如 Clash YAML、sing-box JSON、Base64 订阅、分享链接等。
 - 复现步骤、截图和必要日志。
