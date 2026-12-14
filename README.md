@@ -8,53 +8,57 @@
 
 ## 下载
 
-最新版本：`1.12.0`
+最新版本：`1.12.1`
 
-- [v1.12.0 Release](https://github.com/ks-lm-kf/harmony-kslmkf-karing-hap/releases/tag/v1.12.0)
-- [下载 karing-harmony-1.12.0.hap](https://github.com/ks-lm-kf/harmony-kslmkf-karing-hap/releases/download/v1.12.0/karing-harmony-1.12.0.hap)
-- 文件大小：`68,436,908` bytes
-- SHA256：`6FC283CE66E7511F13B9B7823BB607770CB1A6C6B172DF43AC76F8D8DF24F16D`
+- [v1.12.1 Release](https://github.com/ks-lm-kf/harmony-kslmkf-karing-hap/releases/tag/v1.12.1)
+- [下载 karing-harmony-1.12.1.hap](https://github.com/ks-lm-kf/harmony-kslmkf-karing-hap/releases/download/v1.12.1/karing-harmony-1.12.1.hap)
+- 文件大小：`67,882,576` bytes
+- SHA256：`871D9F26BDB776AC72F661BF6C829828C5AA10D9C302AE1972E6BA04A3496B9B`
 
 历史版本：
 
+- [v1.12.0 Release](https://github.com/ks-lm-kf/harmony-kslmkf-karing-hap/releases/tag/v1.12.0)
+- [下载 karing-harmony-1.12.0.hap](https://github.com/ks-lm-kf/harmony-kslmkf-karing-hap/releases/download/v1.12.0/karing-harmony-1.12.0.hap)
+- SHA256：`108EA5BCDE90D18C5030CCF682769C352A2EEF07AE37C996D9276D051D29CA0C`
+
 - [v1.11.1 Release](https://github.com/ks-lm-kf/harmony-kslmkf-karing-hap/releases/tag/v1.11.1)
 - [下载 karing-harmony-1.11.1.hap](https://github.com/ks-lm-kf/harmony-kslmkf-karing-hap/releases/download/v1.11.1/karing-harmony-1.11.1.hap)
-- SHA256：`D3AEC231E96C5EEF243FC57CD5BDBEDDE696BC1D2D3B11F6534D630C29521A85`
+- SHA256：`827B81363B10E7215D5A0ACA22C688947F4BBE823B0972860D7028AD266B2C98`
 
 - [v1.11.0 Release](https://github.com/ks-lm-kf/harmony-kslmkf-karing-hap/releases/tag/v1.11.0)
 - [下载 karing-harmony-1.11.0.hap](https://github.com/ks-lm-kf/harmony-kslmkf-karing-hap/releases/download/v1.11.0/karing-harmony-1.11.0.hap)
-- SHA256：`8FCD80E44114421CA57808ADD801575CBE3FD9B964C230B36C979CFD07139EED`
+- SHA256：`F684F45E00601F06D0193B5A0FDDC6A3848E44165601FAB6CD0F478182ADA8A0`
 
 - [v1.10.0 Release](https://github.com/ks-lm-kf/harmony-kslmkf-karing-hap/releases/tag/v1.10.0)
 - [下载 karing-harmony-1.10.0.hap](https://github.com/ks-lm-kf/harmony-kslmkf-karing-hap/releases/download/v1.10.0/karing-harmony-1.10.0.hap)
-- SHA256：`3851336BA2604E3AA3C634A08046EBAE37C2207A98E6A666EF1C29B802342A50`
+- SHA256：`60DE78FF33BAD00F092A38B7014A1A93E6F85DD013477D375283744E175154FA`
 - [v1.0.9-beta Release](https://github.com/ks-lm-kf/harmony-kslmkf-karing-hap/releases/tag/v1.0.9-beta)
 - [下载 karing-harmony-1.0.9-beta.hap](https://github.com/ks-lm-kf/harmony-kslmkf-karing-hap/releases/download/v1.0.9-beta/karing-harmony-1.0.9-beta.hap)
-- SHA256：`3D1D3B1CE044CC784FD357C368D3FAC11D7F6E902764E9768268CEE100C95517`
+- SHA256：`B90B2CD200B37E222BD4B0C339484096CB30020953916CC84DC3FD28CDE9F312`
 - [v1.0.8-beta Release](https://github.com/ks-lm-kf/harmony-kslmkf-karing-hap/releases/tag/v1.0.8-beta)
 - [下载 karing-harmony-1.0.8-beta.hap](https://github.com/ks-lm-kf/harmony-kslmkf-karing-hap/releases/download/v1.0.8-beta/karing-harmony-1.0.8-beta.hap)
-- SHA256：`CF9E254982F5204C6C29BD05A6D3332C791FDDC28F50A6291D5867005B57CDCA`
+- SHA256：`E324D9929B4FD8D7E857034E5AF55E4BFFA194CF5CFB8DCA75C97536BAFC4652`
 - [v1.0.7-beta Release](https://github.com/ks-lm-kf/harmony-kslmkf-karing-hap/releases/tag/v1.0.7-beta)
 - [下载 karing-harmony-1.0.7-beta.hap](https://github.com/ks-lm-kf/harmony-kslmkf-karing-hap/releases/download/v1.0.7-beta/karing-harmony-1.0.7-beta.hap)
-- SHA256：`A4237FA16A283612C482D530EDB90D29F8AC0AECEB615E8266258E48CF6F8252`
+- SHA256：`D86E35DC4D1798D6C1321F1540ADAD4365C3F15DA68E7D8F74C4CBAC15094D56`
 - [v1.0.6-beta Release](https://github.com/ks-lm-kf/harmony-kslmkf-karing-hap/releases/tag/v1.0.6-beta)
 - [下载 karing-harmony-1.0.6-beta.hap](https://github.com/ks-lm-kf/harmony-kslmkf-karing-hap/releases/download/v1.0.6-beta/karing-harmony-1.0.6-beta.hap)
-- SHA256：`932FEF3096BB0A7EE01516EAE09A33B2C21BEE2E938F4B3443AA13D22FB0D4CC`
+- SHA256：`B511A5491CB6D29DAED06303984676390C638428C6DF1032F21E0DD92E54E475`
 - [v1.0.5-beta Release](https://github.com/ks-lm-kf/harmony-kslmkf-karing-hap/releases/tag/v1.0.5-beta)
 - [下载 karing-harmony-1.0.5-beta.hap](https://github.com/ks-lm-kf/harmony-kslmkf-karing-hap/releases/download/v1.0.5-beta/karing-harmony-1.0.5-beta.hap)
-- SHA256：`1BBF8DA187192A443FB1660534792905C4503BC3CEE7CB3D8320A4050FD1AABA`
+- SHA256：`8E2BD29F448F894717B3E4A099AD40EFE57946A1E2763297C5BDDEE2548F01E7`
 - [v1.0.4 Release](https://github.com/ks-lm-kf/harmony-kslmkf-karing-hap/releases/tag/v1.0.4)
 - [下载 karing-harmony-1.0.4.hap](https://github.com/ks-lm-kf/harmony-kslmkf-karing-hap/releases/download/v1.0.4/karing-harmony-1.0.4.hap)
-- SHA256：`487B749BD177E13A368E1010ABAF9F6A15BE1A532FB4E31CE262DBFF7EDBF0ED`
+- SHA256：`E6A637449641A8F6100F83A4826EE3E269BCF51AAE133492C4880A0DED532FFC`
 - [v1.0.3 Release](https://github.com/ks-lm-kf/harmony-kslmkf-karing-hap/releases/tag/v1.0.3)
 - [下载 karing-harmony-1.0.3.hap](https://github.com/ks-lm-kf/harmony-kslmkf-karing-hap/releases/download/v1.0.3/karing-harmony-1.0.3.hap)
-- SHA256：`561C422D7636AB87F921FC6261F6881596AB7AE50F9876EF1635074182078959`
+- SHA256：`B81616AC55F0BEE3B0001A59AD37F774153FF89B34E7CCEDABC87963F56B30C3`
 - [v1.0.2 Release](https://github.com/ks-lm-kf/harmony-kslmkf-karing-hap/releases/tag/v1.0.2)
 - [下载 karing-harmony-1.0.2.hap](https://github.com/ks-lm-kf/harmony-kslmkf-karing-hap/releases/download/v1.0.2/karing-harmony-1.0.2.hap)
-- SHA256：`2FE93FC9604EAAA1F649E70114AA40C74F260134C0D48378EAA01D4A9374A835`
+- SHA256：`79A878A8CA8635C8E16E60B0D33E6FE0DB07D7285515A620C6DDC52836A95712`
 - [v1.0.1 Release](https://github.com/ks-lm-kf/harmony-kslmkf-karing-hap/releases/tag/v1.0.1)
 - [下载 karing-harmony-1.0.1.hap](https://github.com/ks-lm-kf/harmony-kslmkf-karing-hap/releases/download/v1.0.1/karing-harmony-1.0.1.hap)
-- SHA256：`1cf7be83e0211ef490a661c9ecc633a74804bdfeba3611e9f670631ec93446a4`
+- SHA256：`D785A9AE8C15F87020DDA6701A2CB874431C198CD852B6BE853803D7C254F547`
 - [v1.0.0-beta Release](https://github.com/ks-lm-kf/harmony-kslmkf-karing-hap/releases/tag/v1.0.0-beta)
 
 ## 兼容性
@@ -66,7 +70,7 @@
 - `compatibleSdkVersion`：HarmonyOS `6.1.0(23)`
 - 目标设备 API：API 23 及以上手机，已在 API 26 真机验证
 
-`1.12.0` 是面向手机的 arm64 HAP，不包含仅用于模拟器的 `x86_64` ABI。
+`1.12.1` 是面向手机的 arm64 HAP，不包含仅用于模拟器的 `x86_64` ABI。
 
 ## 特性
 
@@ -86,12 +90,29 @@
 - 设置页 / 组件页显示应用、Native wrapper 和 Karing / sing-box 核心相关版本信息。
 - 首页显示本机公网与代理出口的 IPv4、IPv6、国家和地区，并提供常用境外站点实时延迟与半小时速度折线图。
 - 支持跟随系统、浅色、深色、主题色、自定义颜色、自定义背景图（含默认光场状态标识与实时玻璃预览），并可独立调节背景图不透明度、卡片不透明度与背景模糊度。
+- 内置“隐私与泄露防护”（设置 -> DNS，默认开启），支持加密双 DoH 防 DNS 泄露、内核 `::/0` IPv6 隧道（可切换拦截防泄露或双栈代理隧道）以及 WebRTC STUN/TURN 阻断。
 - 采用 HarmonyOS 6.1 原生液态玻璃与全屏沉浸式布局（`HdsNavigation` + 悬浮胶囊 `HdsTabs` + `hdsMaterial` 系统材质）。
 - 设置页支持诊断日志开关、20 MiB 自动覆盖、崩溃恢复记录、容量统计、导出和清除。
 
 ## 更新日志
 
 完整记录见 [CHANGELOG.md](CHANGELOG.md)。
+
+### 1.12.1
+
+- 新增“隐私与泄露防护”完整体系（位于“设置 -> DNS”，默认全部开启），全面治理 DNS、IPv6 与 WebRTC 泄露：
+  - **DNS 泄露防护**：非直连 DNS 查询强制经代理通道加密双 DoH（Cloudflare + Google IP 字面量竞速）解析，国内分流使用加密双 DoH（AliDNS + DNSPod），禁用 EDNS0 Client Subnet（ECS）传递，拦截 RFC 9462 DDR / 浏览器 DoH 探测域名、DoT/DoQ 端口（784/853/8853）及国内 DoH 旁路，移除旧版 `1.1.1.1/32` 境外直连漏洞；全局模式完全禁用本地 DNS 与外部直连诊断探测。
+  - **IPv6 内核隧道修复与双模式支持**：修复 HarmonyOS VPN 因 IPv6 路由传递全零网关 `::` 触发内核 `-EINVAL` 丢弃 `::/0` 路由、以及旧 ULA 地址（`fd00:...`）未通过系统全球单播链路校验导致 IPv6 绕过隧道的问题，现已切换为 RFC 5180 `2001:2::1/126` 与空网关直连链路并真机实测 `::/0` 生效于 `vpn-tun`；开启防护时拦截公网 IPv6 与 `AAAA` 解析（返回空 `NOERROR` 防止系统回退），关闭防护时切换为双栈 FakeIPv6（`fc00::/18`）走代理隧道转发。
+  - **WebRTC 泄露防护**：在 DNS 与路由双层拦截 STUN/TURN 协议、常用端口（3478/3479/5349/5350 及 19302-19309）与探测域名，防止浏览器暴露真实 IP。
+- 修复“节点地址策略”在 `sing-box 1.14` 中因旧字段 `domain_strategy` 被删除而失效的问题：改为写入标准 `domain_resolver.strategy` 并覆盖普通代理节点与 WireGuard `endpoints`，补充仅 IPv4 / 仅 IPv6 无匹配地址时的明确报错与域名节点数量统计。
+- 全面审计并修复多处功能空壳、破坏性编辑与状态割裂问题：
+  - 修复关闭规则集与“直连更新”被底层覆盖回默认代理规则集的问题，同步对齐后台订阅更新任务配置。
+  - 修复负载均衡编辑器点选错组、误将 `GLOBAL` / `manualSelect` 改写为 `urltest` 的问题，并使自定义均衡组在开启均衡后可于代理页正常展示与选择。
+  - 修复首页“自动选优”默认不可用、未连接报英文错误以及全局模式下无法切换的问题；修复代理页排序按钮文案反转与未连接时无法预选节点的问题。
+  - 修复“外部 DNS + 直连模式”启动崩溃，以及外部 DNS 故障熔断后恢复时无法自动解封连接的问题；直连模式不再拦截 `UDP 443`。
+  - 修复配置编辑弹窗失败直接关闭丢内容、编辑非当前配置强切活动配置、规则集编辑器改名不联动路由与保存后被全局默认覆写、多处 `ForEach` Key 导致刷新与编辑不更新、运行时切换浅色/深色模式系统栏不同步、纯净简约模式下低卡片不透明度导致弹窗透明难读等问题。
+- 清理首页连接卡片顶部冗余状态徽章与底部残留英文提示，移除使用条款弹窗中多余的隐私标签胶囊，并将界面可见的英文状态标签统一中文化。
+- 保持 API 23 最低兼容、API 24 目标版本和 arm64-v8a 手机 HAP，已通过 `28/28` 本地单元测试并在 API 26 真机完成内核路由、泄露防护与界面全场景验证。
 
 ### 1.12.0
 
@@ -218,7 +239,7 @@
 提交问题时建议包含：
 
 - 手机型号、HarmonyOS 版本和 API 版本。
-- HAP 版本，例如 `1.12.0`。
+- HAP 版本，例如 `1.12.1`。
 - 安装方式和是否为首次安装。
 - 订阅或配置类型，例如 Clash YAML、sing-box JSON、Base64 订阅、分享链接等。
 - 复现步骤、截图和必要日志。
