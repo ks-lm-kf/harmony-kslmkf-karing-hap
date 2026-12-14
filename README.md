@@ -8,14 +8,18 @@
 
 ## 下载
 
-最新版本：`1.12.0`
+最新版本：`1.12.1`
+
+- [v1.12.1 Release](https://github.com/ks-lm-kf/harmony-kslmkf-karing-hap/releases/tag/v1.12.1)
+- [下载 karing-harmony-1.12.1.hap](https://github.com/ks-lm-kf/harmony-kslmkf-karing-hap/releases/download/v1.12.1/karing-harmony-1.12.1.hap)
+- 文件大小：`68,497,814` bytes
+- SHA256：`314BD52DB373BDC9DC08B8EB66E3C35D9692031C7BEDE7F682F6E7C1393B97C5`
+
+历史版本：
 
 - [v1.12.0 Release](https://github.com/ks-lm-kf/harmony-kslmkf-karing-hap/releases/tag/v1.12.0)
 - [下载 karing-harmony-1.12.0.hap](https://github.com/ks-lm-kf/harmony-kslmkf-karing-hap/releases/download/v1.12.0/karing-harmony-1.12.0.hap)
-- 文件大小：`68,436,908` bytes
 - SHA256：`6FC283CE66E7511F13B9B7823BB607770CB1A6C6B172DF43AC76F8D8DF24F16D`
-
-历史版本：
 
 - [v1.11.1 Release](https://github.com/ks-lm-kf/harmony-kslmkf-karing-hap/releases/tag/v1.11.1)
 - [下载 karing-harmony-1.11.1.hap](https://github.com/ks-lm-kf/harmony-kslmkf-karing-hap/releases/download/v1.11.1/karing-harmony-1.11.1.hap)
@@ -66,7 +70,7 @@
 - `compatibleSdkVersion`：HarmonyOS `6.1.0(23)`
 - 目标设备 API：API 23 及以上手机，已在 API 26 真机验证
 
-`1.12.0` 是面向手机的 arm64 HAP，不包含仅用于模拟器的 `x86_64` ABI。
+`1.12.1` 是面向手机的 arm64 HAP，不包含仅用于模拟器的 `x86_64` ABI。
 
 ## 特性
 
@@ -86,12 +90,29 @@
 - 设置页 / 组件页显示应用、Native wrapper 和 Karing / sing-box 核心相关版本信息。
 - 首页显示本机公网与代理出口的 IPv4、IPv6、国家和地区，并提供常用境外站点实时延迟与半小时速度折线图。
 - 支持跟随系统、浅色、深色、主题色、自定义颜色、自定义背景图（含默认光场状态标识与实时玻璃预览），并可独立调节背景图不透明度、卡片不透明度与背景模糊度。
+- 内置“隐私与泄露防护”（设置 -> DNS，默认开启），支持加密双 DoH 防 DNS 泄露、内核 `::/0` IPv6 隧道（可切换拦截防泄露或双栈代理隧道）以及 WebRTC STUN/TURN 阻断。
 - 采用 HarmonyOS 6.1 原生液态玻璃与全屏沉浸式布局（`HdsNavigation` + 悬浮胶囊 `HdsTabs` + `hdsMaterial` 系统材质）。
 - 设置页支持诊断日志开关、20 MiB 自动覆盖、崩溃恢复记录、容量统计、导出和清除。
 
 ## 更新日志
 
 完整记录见 [CHANGELOG.md](CHANGELOG.md)。
+
+### 1.12.1
+
+- 新增“隐私与泄露防护”完整体系（位于“设置 -> DNS”，默认全部开启），全面治理 DNS、IPv6 与 WebRTC 泄露：
+  - **DNS 泄露防护**：非直连 DNS 查询强制经代理通道加密双 DoH（Cloudflare + Google IP 字面量竞速）解析，国内分流使用加密双 DoH（AliDNS + DNSPod），禁用 EDNS0 Client Subnet（ECS）传递，拦截 RFC 9462 DDR / 浏览器 DoH 探测域名、DoT/DoQ 端口（784/853/8853）及国内 DoH 旁路，移除旧版 `1.1.1.1/32` 境外直连漏洞；全局模式完全禁用本地 DNS 与外部直连诊断探测。
+  - **IPv6 内核隧道修复与双模式支持**：修复 HarmonyOS VPN 因 IPv6 路由传递全零网关 `::` 触发内核 `-EINVAL` 丢弃 `::/0` 路由、以及旧 ULA 地址（`fd00:...`）未通过系统全球单播链路校验导致 IPv6 绕过隧道的问题，现已切换为 RFC 5180 `2001:2::1/126` 与空网关直连链路并真机实测 `::/0` 生效于 `vpn-tun`；开启防护时拦截公网 IPv6 与 `AAAA` 解析（返回空 `NOERROR` 防止系统回退），关闭防护时切换为双栈 FakeIPv6（`fc00::/18`）走代理隧道转发。
+  - **WebRTC 泄露防护**：在 DNS 与路由双层拦截 STUN/TURN 协议、常用端口（3478/3479/5349/5350 及 19302-19309）与探测域名，防止浏览器暴露真实 IP。
+- 修复“节点地址策略”在 `sing-box 1.14` 中因旧字段 `domain_strategy` 被删除而失效的问题：改为写入标准 `domain_resolver.strategy` 并覆盖普通代理节点与 WireGuard `endpoints`，补充仅 IPv4 / 仅 IPv6 无匹配地址时的明确报错与域名节点数量统计。
+- 全面审计并修复多处功能空壳、破坏性编辑与状态割裂问题：
+  - 修复关闭规则集与“直连更新”被底层覆盖回默认代理规则集的问题，同步对齐后台订阅更新任务配置。
+  - 修复负载均衡编辑器点选错组、误将 `GLOBAL` / `manualSelect` 改写为 `urltest` 的问题，并使自定义均衡组在开启均衡后可于代理页正常展示与选择。
+  - 修复首页“自动选优”默认不可用、未连接报英文错误以及全局模式下无法切换的问题；修复代理页排序按钮文案反转与未连接时无法预选节点的问题。
+  - 修复“外部 DNS + 直连模式”启动崩溃，以及外部 DNS 故障熔断后恢复时无法自动解封连接的问题；直连模式不再拦截 `UDP 443`。
+  - 修复配置编辑弹窗失败直接关闭丢内容、编辑非当前配置强切活动配置、规则集编辑器改名不联动路由与保存后被全局默认覆写、多处 `ForEach` Key 导致刷新与编辑不更新、运行时切换浅色/深色模式系统栏不同步、纯净简约模式下低卡片不透明度导致弹窗透明难读等问题。
+- 清理首页连接卡片顶部冗余状态徽章与底部残留英文提示，移除使用条款弹窗中多余的隐私标签胶囊，并将界面可见的英文状态标签统一中文化。
+- 保持 API 23 最低兼容、API 24 目标版本和 arm64-v8a 手机 HAP，已通过 `28/28` 本地单元测试并在 API 26 真机完成内核路由、泄露防护与界面全场景验证。
 
 ### 1.12.0
 
@@ -218,7 +239,7 @@
 提交问题时建议包含：
 
 - 手机型号、HarmonyOS 版本和 API 版本。
-- HAP 版本，例如 `1.12.0`。
+- HAP 版本，例如 `1.12.1`。
 - 安装方式和是否为首次安装。
 - 订阅或配置类型，例如 Clash YAML、sing-box JSON、Base64 订阅、分享链接等。
 - 复现步骤、截图和必要日志。
